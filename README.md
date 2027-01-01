@@ -115,12 +115,12 @@ Every month, a Github action automatically updates the README using the data and
 | [IPA](https://github.com/PacificBiosciences/pbipa) |  | 2022-3 |
 | [LJA](https://github.com/AntonBankevich/LJA) | 10.1101/2020.12.10.420448 | 2023-8 |
 | [mdBG](https://github.com/ekimb/rust-mdbg/) | 10.1016/j.cels.2021.08.009 | 2024-9 |
-| [MBG](https://github.com/maickrau/MBG) | 10.1093/bioinformatics/btab004 | 2025-9 |
+| [MBG](https://github.com/maickrau/MBG) | 10.1093/bioinformatics/btab004 | 2026-12 |
 | [NextDenovo](https://github.com/Nextomics/NextDenovo) | 10.1186/s13059-024-03252-4 | 2024-5 |
 | [PECAT](https://github.com/lemene/PECAT) | 10.1101/2022.09.25.509436 | 2026-11 |
 | [Peregrine](https://github.com/cschin/Peregrine) |  | 2022-2 |
 | [Raven](https://github.com/lbcb-sci/raven) | 10.1038/s43588-021-00073-4 | 2023-11 |
-| [verkko](https://github.com/marbl/verkko) | 10.1101/2022.06.24.497523 | 2026-11 |
+| [verkko](https://github.com/marbl/verkko) | 10.1101/2022.06.24.497523 | 2026-12 |
 | [wtdbg2](https://github.com/ruanjue/wtdbg2) | 10.1038/s41592-019-0669-3 | 2020-12 |
 ## Assembly pre and post-processing
 
@@ -133,6 +133,7 @@ Every month, a Github action automatically updates the README using the data and
 |  | [Daccord](https://github.com/gt1/daccord) | 10.1101/106252 | 2018-9 |
 |  | [FLAS](https://github.com/baoe/FLAS) | 10.1093/bioinformatics/btz206 | 2019-2 |
 |  | [HALC](https://github.com/lanl001/halc) | 10.1186/s12859-017-1610-3 | 2018-5 |
+|  | [HALE](https://github.com/at-cg/HALE) | 10.1186/s13015-026-00302-3 | 2026-1 |
 |  | [MECAT](https://github.com/xiaochuanle/MECAT) | 10.1038/nmeth.4432 | 2019-2 |
 |  | [MECAT2](https://github.com/xiaochuanle/MECAT2) | 10.1038/nmeth.4432 | 2020-4 |
 |  | [NECAT](https://github.com/xiaochuanle/NECAT) | 10.1038/s41467-020-20236-7 | 2021-3 |
@@ -169,9 +170,9 @@ Every month, a Github action automatically updates the README using the data and
 |:------|:------|:------------| ----------- |
 | __Long reads__ | [HaploMerger2](https://github.com/mapleforest/HaploMerger2) | 10.1093/bioinformatics/btx220 | 2026-5 |
 |  | [purge_dups](https://github.com/dfguan/purge_dups) | 10.1093/bioinformatics/btaa025 | 2025-10 |
-|  | [Purge Haplotigs](https://bitbucket.org/mroachawri/purge_haplotigs) |  10.1186/s12859-018-2485-7 | 2024-2 |
+|  | [Purge Haplotigs](https://bitbucket.org/mroachawri/purge_haplotigs) |  10.1186/s12859-018-2485-7 | 2022 |
 | __Long reads + short reads__ | [Redundans](https://github.com/lpryszcz/redundans) | 10.1093/nar/gkw294 | 2026-7 |
-| __No reads__ | [HapSolo](https://github.com/ESB-AI-Lab/HapSolo) | 10.1186/s12859-020-03939-y | 2026-10 |
+| __No reads__ | [HapSolo](https://github.com/ESB-AI-Lab/HapSolo) | 10.1186/s12859-020-03939-y | 2026-12 |
 
 ### Scaffolding
 
@@ -186,7 +187,7 @@ Every month, a Github action automatically updates the README using the data and
 |  | [GreenHill](https://github.com/ShunOuchi/GreenHill) | 10.1186/s13059-023-03006-8 | 2026-11 |
 |  | [HapHiC](https://github.com/zengxiaofei/HapHiC) | 10.1101/2023.11.18.567668 | 2026-11 |
 |  | [HiCAssembler](https://github.com/maxplanck-ie/HiCAssembler) | 10.1101/gad.328971.119 | 2024-9 |
-|  | [instaGRAAL](https://github.com/koszullab/instaGRAAL) | 10.1186/s13059-020-02041-z | 2026-11 |
+|  | [instaGRAAL](https://github.com/koszullab/instaGRAAL) | 10.1186/s13059-020-02041-z | 2026-12 |
 |  | [Lachesis](https://github.com/shendurelab/LACHESIS) | 10.1038/nbt.2727 | 2017-12 |
 |  | [msscaf](https://github.com/mzytnicki/msscaf) |  | 2022-10 |
 |  | [pin_hic](https://github.com/dfguan/pin_hic) | 10.1186/s12859-021-04453-5 | 2021-12 |
