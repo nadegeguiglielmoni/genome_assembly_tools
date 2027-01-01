@@ -48,7 +48,7 @@ Every month, a Github action automatically updates the README using the data and
 
 | Assembler | Publication | Last update |
 |:----------|:------------|:------------|
-| [ABySS](https://github.com/bcgsc/abyss) | 10.1101/gr.214346.116 | 2026-4 |
+| [ABySS](https://github.com/BirolLab/abyss) | 10.1101/gr.214346.116 | 2026-4 |
 | [ALLPATHS](https://software.broadinstitute.org/allpaths-lg/blog/?page_id=12) | 10.1101/gr.7337908 | 2008 |
 | [BASE](https://github.com/dhlbh/BASE) | 10.1186/s12864-016-2829-5 | 2016-1 |
 | [CABOG](http://wgs-assembler.sourceforge.net) | 10.1093/bioinformatics/btn548 | 2008 |
@@ -89,8 +89,8 @@ Every month, a Github action automatically updates the README using the data and
 |:----------|:------------|:------------|
 | [Canu](https://github.com/marbl/canu) | 10.1101/gr.215087.116 | 2026-10 |
 | [FALCON](https://github.com/PacificBiosciences/FALCON) | 10.1038/nmeth.4035 | 2018-4 |
-| [Flye](https://github.com/fenderglass/Flye) | 10.1038/s41587-019-0072-8 | 2026-11 |
-| [GoldRush](https://github.com/bcgsc/goldrush) | 10.1101/2022.10.25.513734 | 2026-3 |
+| [Flye](https://github.com/mikolmogorov/Flye) | 10.1038/s41587-019-0072-8 | 2026-11 |
+| [GoldRush](https://github.com/BirolLab/goldrush) | 10.1101/2022.10.25.513734 | 2026-3 |
 | [HINGE](https://github.com/HingeAssembler/HINGE) | 10.1101/gr.216465.116 | 2019-1 |
 | [MECAT](https://github.com/xiaochuanle/MECAT) | 10.1038/nmeth.4432 | 2019-2 |
 | [MECAT2](https://github.com/xiaochuanle/MECAT2) | 10.1038/nmeth.4432 | 2020-4 |
@@ -109,7 +109,7 @@ Every month, a Github action automatically updates the README using the data and
 | Assembler | Publication | Last update |
 |:----------|:------------|:------------|
 | [Alice-asm](https://github.com/rolandfaure/alice-asm) |  | 2026-11 |
-| [Flye](https://github.com/fenderglass/Flye) | 10.1038/s41587-019-0072-8 | 2026-11 |
+| [Flye](https://github.com/mikolmogorov/Flye) | 10.1038/s41587-019-0072-8 | 2026-11 |
 | [HiCanu](https://github.com/marbl/canu) | 10.1101/gr.215087.116 | 2026-10 |
 | [hifiasm](https://github.com/chhylp123/hifiasm) | 10.1038/s41592-020-01056-5 | 2025-3 |
 | [IPA](https://github.com/PacificBiosciences/pbipa) |  | 2022-3 |
@@ -154,7 +154,7 @@ Every month, a Github action automatically updates the README using the data and
 |:------|:------|:------------| ----------- |
 | __Long reads__ | [Arrow]() |  | 2014 |
 |  | [CONSENT](https://github.com/morispi/CONSENT) | 10.1038/s41598-020-80757-5 | 2024-2 |
-|  | [GoldRush](https://github.com/bcgsc/goldrush) | 10.1101/2022.10.25.513734 | 2026-3 |
+|  | [GoldRush](https://github.com/BirolLab/goldrush) | 10.1101/2022.10.25.513734 | 2026-3 |
 |  | [Quiver]() |  | 2014 |
 | __Long reads + short reads__ | [ Hapo-G](https://github.com/institut-de-genomique/HAPO-G) | 10.1093/nargab/lqab034 | 2025-10 |
 |  | [HyPo](https://github.com/kensung-lab/hypo) | 10.1101/2019.12.19.882506 | 2020-2 |
@@ -205,7 +205,7 @@ Every month, a Github action automatically updates the README using the data and
 | __Long reads__ | [DENTIST](https://github.com/a-ludi/dentist) | 10.1093/gigascience/giab100 | 2024-2 |
 |  | [FinisherSC](https://github.com/kakitone/finishingTool) | 10.1093/bioinformatics/btv280 | 2016-11 |
 |  | [gapless]() | 10.1101/2022.03.08.483466 |  |
-|  | [GoldRush](https://github.com/bcgsc/goldrush) | 10.1101/2022.10.25.513734 | 2026-3 |
+|  | [GoldRush](https://github.com/BirolLab/goldrush) | 10.1101/2022.10.25.513734 | 2026-3 |
 |  | [LINKS](https://github.com/bcgsc/LINKS) | 10.1186/s13742-015-0076-3 | 2026-11 |
 |  | [LRScaf](https://github.com/shingocat/lrscaf) | 10.1186/s12864-019-6337-2 | 2021-11 |
 |  | [npScarf](https://github.com/mdcao/npScarf) | 10.1038/ncomms14515 | 2019-10 |
